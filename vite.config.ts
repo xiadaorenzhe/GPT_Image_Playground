@@ -457,7 +457,7 @@ export default defineConfig(({ command }) => {
         },
       },
     ],
-    base: command === 'build' ? './' : '/',
+    base: "/GPT_Image_Playground/",
     define: {
       __APP_VERSION__: JSON.stringify(pkg.version),
       __DEV_PROXY_CONFIG__: JSON.stringify(devProxyConfig),
